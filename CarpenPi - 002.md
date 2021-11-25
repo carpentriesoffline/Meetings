@@ -1,5 +1,8 @@
 # CarpenPi - Second Meeting: 
 
+[![hackmd-github-sync-badge](https://hackmd.io/cAyXcXsuQh6rZ7TxC8sOng/badge)](https://hackmd.io/cAyXcXsuQh6rZ7TxC8sOng)
+
+
 Europe/London
 Date: 	26 May 2021
 Time: 	16:00:00
