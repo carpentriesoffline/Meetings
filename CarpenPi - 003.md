@@ -1,5 +1,8 @@
 # CarpenPi - Third Community Meeting
 
+[![hackmd-github-sync-badge](https://hackmd.io/jyPUz4kzR3KaXue_gwbn1g/badge)](https://hackmd.io/jyPUz4kzR3KaXue_gwbn1g)
+
+
 ## [Code of Conduct](https://docs.carpentries.org/topic_folders/policies/code-of-conduct.html)
 
 * Use welcoming and inclusive language
