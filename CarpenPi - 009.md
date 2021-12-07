@@ -1,4 +1,7 @@
 # CarpenPi Community Meeting 9
+
+[![hackmd-github-sync-badge](https://hackmd.io/q9-NxC92TDmLCFjITYVU1g/badge)](https://hackmd.io/q9-NxC92TDmLCFjITYVU1g)
+
 ## Date: 2021-12-07
 
 ## [Code of Conduct](https://docs.carpentries.org/topic_folders/policies/code-of-conduct.html)
